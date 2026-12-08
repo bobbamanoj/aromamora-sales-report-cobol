@@ -1,0 +1,169 @@
+AROMAMORA PLC  ESSENTIAL OIL SALES  PAGE 0001  PROGRAMMER: BOBBA MANOJ
+
+AROMAMORA PLC
+ESSENTIAL OIL SALES REPORT
+MONTHLY SALES
+
+
+CUSTOMER NAME              OIL NAME               QTY SOLD (ML)       SALES VALUE
+AROMANIACS                 CLOVE                           150                    112.50
+                           PETITGRAIN                      100                     65.00
+
+CUSTOMER TOTALS FOR AROMANIACS
+  TOTAL QUANTITY SOLD (ML):           250
+  TOTAL SALES VALUE:                   177.50
+AROMANTICS                 CLARY SAGE                      325                    211.25
+                           SANDALWOOD                      230                    184.00
+                           TEA TREE                        650                    312.00
+                           YLANG-YLANG                   1,170                  1,228.50
+
+CUSTOMER TOTALS FOR AROMANTICS
+  TOTAL QUANTITY SOLD (ML):         2,375
+  TOTAL SALES VALUE:                 1,935.75
+BOOTS CHEMISTS             BASIL                         3,600                  1,476.00
+                           JASMINE                       1,800                 22,500.00
+                           PETITGRAIN                      900                    585.00
+
+CUSTOMER TOTALS FOR BOOTS CHEMISTS
+  TOTAL QUANTITY SOLD (ML):         6,300
+  TOTAL SALES VALUE:                24,561.00
+EATS OF EDEN               YLANG-YLANG                   1,485                  1,559.25
+
+CUSTOMER TOTALS FOR EATS OF EDEN
+  TOTAL QUANTITY SOLD (ML):         1,485
+  TOTAL SALES VALUE:                 1,559.25
+HEAVEN SCENT               BENZOIN                         750                    240.00
+                           EUCALYPTUS                    1,000                    630.00
+                           JASMINE                         250                  3,125.00
+                           PATCHOULI                       675                    486.00
+                           ROSEMARY                        125                     62.50
+                           SANDALWOOD                       70                     56.00
+                           YLANG-YLANG                     995                  1,044.75
+
+CUSTOMER TOTALS FOR HEAVEN SCENT
+  TOTAL QUANTITY SOLD (ML):         3,865
+  TOTAL SALES VALUE:                 5,644.25
+MAKING SCENTS OF IT OIL    CAJUPUT                          25                      7.25
+                           FRANKINCENSE                    125                     81.25
+                           MARJORAM                        160                    104.00
+                           MELISSA                          45                     56.25
+AROMAMORA PLC  ESSENTIAL OIL SALES  PAGE 0002  PROGRAMMER: BOBBA MANOJ
+
+CUSTOMER NAME              OIL NAME               QTY SOLD (ML)       SALES VALUE
+MAKING SCENTS OF IT OIL    PETITGRAIN                      500                    325.00
+
+CUSTOMER TOTALS FOR MAKING SCENTS OF IT OIL
+  TOTAL QUANTITY SOLD (ML):           855
+  TOTAL SALES VALUE:                   573.75
+ODOURS OF SANCTITY         CAJUPUT                         135                     39.15
+                           FRANKINCENSE                     45                     29.25
+
+CUSTOMER TOTALS FOR ODOURS OF SANCTITY
+  TOTAL QUANTITY SOLD (ML):           180
+  TOTAL SALES VALUE:                    68.40
+OIL IN GOOD TIME           GERANIUM                        180                     99.00
+
+CUSTOMER TOTALS FOR OIL IN GOOD TIME
+  TOTAL QUANTITY SOLD (ML):           180
+  TOTAL SALES VALUE:                    99.00
+OIL THE SCENTS IT MAKES    MARJORAM                        945                    614.25
+
+CUSTOMER TOTALS FOR OIL THE SCENTS IT MAKES
+  TOTAL QUANTITY SOLD (ML):           945
+  TOTAL SALES VALUE:                   614.25
+OILS FOR ALL               BENZOIN                          25                      8.00
+                           BERGAMOT                      1,625                    731.25
+                           CAJUPUT                         550                    159.50
+                           CEDARWOOD                        25                     13.75
+                           CHAMOMILE                        25                      9.75
+                           CLARY SAGE                       25                     16.25
+                           CLOVE                           675                    506.25
+                           CYPRESS                         400                    176.00
+                           EUCALYPTUS                       25                     15.75
+                           FRANKINCENSE                     25                     16.25
+                           GERANIUM                         25                     13.75
+                           GINGER                           25                     21.25
+                           JASMINE                          10                    125.00
+                           LEMONGRASS                    1,825                  1,222.75
+                           MARJORAM                         25                     16.25
+                           MELISSA                          25                     31.25
+                           MYRRH                            25                     21.25
+                           ORANGE                           25                     12.50
+                           PATCHOULI                        25                     18.00
+                           ROSE OTTO                        70                    717.50
+                           ROSEMARY                         25                     12.50
+                           SANDALWOOD                      600                    480.00
+                           TEA TREE                         25                     12.00
+
+CUSTOMER TOTALS FOR OILS FOR ALL
+  TOTAL QUANTITY SOLD (ML):         6,130
+  TOTAL SALES VALUE:                 4,356.75
+AROMAMORA PLC  ESSENTIAL OIL SALES  PAGE 0003  PROGRAMMER: BOBBA MANOJ
+
+CUSTOMER NAME              OIL NAME               QTY SOLD (ML)       SALES VALUE
+OILS WELL THAT ENDS WELL   NEROLI                        1,000                 11,150.00
+
+CUSTOMER TOTALS FOR OILS WELL THAT ENDS WELL
+  TOTAL QUANTITY SOLD (ML):         1,000
+  TOTAL SALES VALUE:                11,150.00
+SCENTIMENTS                GINGER                          100                     85.00
+                           JASMINE                         950                 11,875.00
+                           LAVENDER                      1,850                  1,110.00
+                           LEMON                         1,250                    687.50
+
+CUSTOMER TOTALS FOR SCENTIMENTS
+  TOTAL QUANTITY SOLD (ML):         4,150
+  TOTAL SALES VALUE:                13,757.50
+SCENTS OF FOREBODING       CHAMOMILE                       360                    140.40
+                           CLARY SAGE                      180                    117.00
+
+CUSTOMER TOTALS FOR SCENTS OF FOREBODING
+  TOTAL QUANTITY SOLD (ML):           540
+  TOTAL SALES VALUE:                   257.40
+SCENTS OF FREEDOM          LEMONGRASS                    2,700                  1,809.00
+
+CUSTOMER TOTALS FOR SCENTS OF FREEDOM
+  TOTAL QUANTITY SOLD (ML):         2,700
+  TOTAL SALES VALUE:                 1,809.00
+SCENTS OF SMELL            MELISSA                         600                    750.00
+                           NEROLI                          200                  2,230.00
+                           PEPPERMINT                      200                    130.00
+
+CUSTOMER TOTALS FOR SCENTS OF SMELL
+  TOTAL QUANTITY SOLD (ML):         1,000
+  TOTAL SALES VALUE:                 3,110.00
+SCENTSUALITY               MARJORAM                         45                     29.25
+                           YLANG-YLANG                     135                    141.75
+
+CUSTOMER TOTALS FOR SCENTSUALITY
+  TOTAL QUANTITY SOLD (ML):           180
+  TOTAL SALES VALUE:                   171.00
+WEALTH FOR HEALTH          BENZOIN                         900                    288.00
+                           CAJUPUT                       1,800                    522.00
+                           EUCALYPTUS                    2,250                  1,417.50
+                           LAVENDER                      2,700                  1,620.00
+                           TEA TREE                      5,400                  2,592.00
+
+CUSTOMER TOTALS FOR WEALTH FOR HEALTH
+  TOTAL QUANTITY SOLD (ML):        13,050
+  TOTAL SALES VALUE:                 6,439.50
+AROMAMORA PLC  ESSENTIAL OIL SALES  PAGE 0004  PROGRAMMER: BOBBA MANOJ
+
+CUSTOMER NAME              OIL NAME               QTY SOLD (ML)       SALES VALUE
+WHIFFS OF WISDOM           BASIL                         1,750                    717.50
+                           BERGAMOT                      1,500                    675.00
+                           GERANIUM                        500                    275.00
+
+CUSTOMER TOTALS FOR WHIFFS OF WISDOM
+  TOTAL QUANTITY SOLD (ML):         3,750
+  TOTAL SALES VALUE:                 1,667.50
+WINNING WHIFFS             MARJORAM                          9                      5.85
+
+CUSTOMER TOTALS FOR WINNING WHIFFS
+  TOTAL QUANTITY SOLD (ML):             9
+  TOTAL SALES VALUE:                     5.85
+
+
+OVERALL TOTALS
+TOTAL QUANTITY SOLD (ML):        48,944
+TOTAL SALES VALUE:                77,957.65
